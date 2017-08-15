@@ -4,9 +4,10 @@ Tässä toistaiseksi satunnaisessa järjestyksessä olevia hyödyllisiä linkkej
 
 ## Apuvälineet & dokumentaatiot
 
-- https://css-tricks.com/
-- https://caniuse.com/
 - https://developer.mozilla.org/en-US/
+- https://www.w3schools.com/
+- https://caniuse.com/
+- https://css-tricks.com/
 
 ## Kirjastot/teknologiat
 
@@ -15,3 +16,4 @@ Tässä toistaiseksi satunnaisessa järjestyksessä olevia hyödyllisiä linkkej
 - http://lesscss.org/
 - http://sass-lang.com
 - https://material.io/guidelines/material-design/introduction.html
+ 
