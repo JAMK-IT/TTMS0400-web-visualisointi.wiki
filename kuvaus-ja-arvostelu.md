@@ -10,4 +10,4 @@
 | 4 | | |
 | 3 | Näyttävä toteutus joka skaalautuu hyvin eri alustoille. Opiskelija on käyttänyt jotain css-kirjastoa. | Yksinkertainen portfoliosivu, Bootstrap, flexbox, ets |
 | 2 | | |
-| 1 | Yksinkertainen toteutus, jossa käytetty valmiita elementtä copy-pastella. Skaalautuu välttävästi. | Boostrapin vakioelementit muokkaamatta |
+| 1 | Yksinkertainen toteutus, jossa käytetty valmiita elementtä copy-pastella. Skaalautuu välttävästi. | CSS-kirjaston vakioelementit muokkaamatta |
