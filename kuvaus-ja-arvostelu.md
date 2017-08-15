@@ -6,7 +6,7 @@
 
 | Arvosana | Tavoitteet | Esimerkki |
 |:---------|------------|-----------|
-| 5 | Haastava toteutus joka on näyttävä ja skaalautuu hyvin eri alustoille. Toteutus sisältää staattisen visualisoinnin lisäksi myös animaatiota. Käyttöliittymä on intuitiivinen. Opiskelija on käyttänyt CSS-kirjaston lisäksi CSS-esiprosessoria. Polyfillit vanhoillekkin selaimille. Raportoinnissa opiskelija osaa vertailla ja perustella valintojansa. | Verkkokauppasivusto, Bootstrap, Flexbox, SASS/LESS, Google Material Design, etc. |
+| 5 | Haastava toteutus joka on näyttävä ja skaalautuu hyvin eri alustoille. Toteutus sisältää staattisen visualisoinnin lisäksi myös animaatiota. Käyttöliittymä on intuitiivinen. Opiskelija on käyttänyt CSS-kirjaston lisäksi CSS-esiprosessoria. Polyfillit vanhoillekkin selaimille. Raportoinnissa opiskelija osaa vertailla ja perustella valintojansa. | Verkkokauppasivusto, Bootstrap/Foundation, Flexbox, SASS/LESS, Google Material Design, etc. |
 | 4 | Näyttävä toteutus joka skaalautuu hyvin eri alustoille. Toteutus sisältää staattisen visualisoinnin lisäksi myös animaatiota ja käyttöliittymääkin on mietitty. Hyvä selaintuki. | Verkkokauppasivusto, Flexbox, Bootstrap/Foundation |
 | 3 | Näyttävä toteutus joka skaalautuu hyvin eri alustoille. | Portfoliosivu, Bootstrap/Foundation, Flexbox, ets |
 | 2 | Yksinkertainen toteutus jossa on visuaalisuutta jo mietitty. Skaalautuu välttävästi. Tukee yleisimpiä selaimia hyvin. | Yksinkertainen portfoliosivu, css-kirjaston elementtejä muokattu omanlaiseksi |
