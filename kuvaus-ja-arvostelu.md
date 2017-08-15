@@ -11,9 +11,7 @@ Kurssilla palautetaan harjoitustyö sekä loppuraportti. Harjoitustyö on jonkin
 - Yleisiä mietteitä työn kulusta
 - Arvosana-ehdotus itselle
 
-Kurssilla minimivaatimus on ottaa käyttöön jokin CSS-kirjasto. Käymme läpi Bootstrapia, mutta esim. Foundation tai joku jonka itse on etsinyt ja osaa sen käytön perustella, käy hyvin.
-
-Suuntaa-antava arvostelu alla taulukossa. 
+Kurssilla minimivaatimus on ottaa käyttöön jokin CSS-kirjasto. Vitosen työssä tarvii verkkosivuston olla jo kattava, sekä käyttää edistyneitä teknologioita.
 
 | Arvosana | Tavoitteet | Tekniikka |
 |:---------|------------|-----------|
@@ -22,3 +20,5 @@ Suuntaa-antava arvostelu alla taulukossa.
 | 3 | Näyttävä toteutus joka skaalautuu hyvin eri alustoille. | Portfoliosivu, Bootstrap/Foundation, Flexbox, etc. |
 | 2 | Yksinkertainen toteutus jossa on visuaalisuutta jo mietitty. Skaalautuu välttävästi. Tukee yleisimpiä selaimia hyvin. | Yksinkertainen portfoliosivu, css-kirjaston elementtejä muokattu omanlaiseksi |
 | 1 | Yksinkertainen toteutus, jossa käytetty valmiita elementtä copy-pastella. Skaalautuu välttävästi. Huono selaintuki. | CSS-kirjaston vakioelementit muokkaamatta |
+
+Taulukon arvostelu suuntaa-antava.
