@@ -4,6 +4,17 @@
 
 ## Arvostelu
 
+Kurssilla palautetaan harjoitustyö sekä loppuraportti. Harjoitustyö on jonkinlainen verkkosivusto/palvelu. Raportissa tulee pohtia seuraavia asioita:
+
+- Resurssit (ajankäyttö)
+- Teknologiavalinnat
+- Yleisiä mietteitä työn kulusta
+- Arvosana-ehdotus itselle
+
+Kurssilla minimivaatimus on ottaa käyttöön jokin CSS-kirjasto. Käymme läpi Bootstrapia, mutta esim. Foundation tai joku jonka itse on etsinyt ja osaa sen käytön perustella, käy hyvin.
+
+Suuntaa-antava arvostelu alla taulukossa. 
+
 | Arvosana | Tavoitteet | Tekniikka |
 |:---------|------------|-----------|
 | 5 | Haastava toteutus joka on näyttävä ja skaalautuu hyvin eri alustoille. Toteutus sisältää staattisen visualisoinnin lisäksi myös animaatiota. Käyttöliittymä on intuitiivinen. Opiskelija on käyttänyt CSS-kirjaston lisäksi CSS-esiprosessoria. Polyfillit vanhoillekkin selaimille. Raportoinnissa opiskelija osaa vertailla ja perustella valintojansa. | Verkkokauppasivusto, Bootstrap/Foundation, Flexbox, Polyfill, SASS/LESS, Google Material Design, etc. |
