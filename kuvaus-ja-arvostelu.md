@@ -1,7 +1,7 @@
 # Kurssikuvaus ja arvostelu
 
 ## Kuvaus
-
+ghdfdg
 ## Arvostelu
 
 Kurssilla palautetaan harjoitustyö sekä loppuraportti. Harjoitustyö on jonkinlainen verkkosivusto/palvelu. Raportissa tulee pohtia seuraavia asioita:
