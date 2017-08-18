@@ -22,4 +22,10 @@ Tässä dokumentissa toistaiseksi satunnaisessa järjestyksessä olevia hyödyll
 - http://sass-lang.com
 - http://lesscss.org/
 - https://material.io/guidelines/material-design/introduction.html
+
+## Versionhallinta (GIT)
+
+- https://try.github.io/
+- http://rogerdudler.github.io/git-guide/
+- https://guides.github.com/
  
