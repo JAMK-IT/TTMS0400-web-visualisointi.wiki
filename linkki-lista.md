@@ -9,6 +9,11 @@ Tässä toistaiseksi satunnaisessa järjestyksessä olevia hyödyllisiä linkkej
 - https://caniuse.com/
 - https://css-tricks.com/
 
+## Verkkokurssit
+
+- https://www.udemy.com/learn-responsive-web-development-from-scratch/
+- https://www.udemy.com/sass-workflow/
+
 ## Kirjastot/teknologiat
 
 - http://getbootstrap.com/
