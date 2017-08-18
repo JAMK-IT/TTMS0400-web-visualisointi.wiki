@@ -1,6 +1,6 @@
 # Linkki-lista
 
-Tässä toistaiseksi satunnaisessa järjestyksessä olevia hyödyllisiä linkkejä:
+Tässä dokumentissa, toistaiseksi satunnaisessa järjestyksessä olevia, hyödyllisiä linkkejä. **Löysitkö hyvän linkin? Heitä Slackiin niin lisätään listaan!**
 
 ## Apuvälineet & dokumentaatiot
 
@@ -22,7 +22,4 @@ Tässä toistaiseksi satunnaisessa järjestyksessä olevia hyödyllisiä linkkej
 - http://sass-lang.com
 - http://lesscss.org/
 - https://material.io/guidelines/material-design/introduction.html
-
-
-**Löysitkö hyvän linkin? Heitä Slackiin niin lisätään listaan!**
  
