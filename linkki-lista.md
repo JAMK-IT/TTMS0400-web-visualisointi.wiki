@@ -1,6 +1,6 @@
 # Linkki-lista
 
-Tässä dokumentissa, toistaiseksi satunnaisessa järjestyksessä olevia, hyödyllisiä linkkejä. **Löysitkö hyvän linkin? Heitä Slackiin niin lisätään listaan!**
+Tässä dokumentissa toistaiseksi satunnaisessa järjestyksessä olevia hyödyllisiä linkkejä. **Löysitkö hyvän linkin? Heitä Slackiin niin lisätään listaan!**
 
 ## Apuvälineet & dokumentaatiot
 
