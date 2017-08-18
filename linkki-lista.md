@@ -4,7 +4,7 @@ Tässä toistaiseksi satunnaisessa järjestyksessä olevia hyödyllisiä linkkej
 
 ## Apuvälineet & dokumentaatiot
 
-- https://developer.mozilla.org/en-US/
+- https://developer.mozilla.org/
 - https://www.w3schools.com/
 - https://caniuse.com/
 - https://css-tricks.com/
