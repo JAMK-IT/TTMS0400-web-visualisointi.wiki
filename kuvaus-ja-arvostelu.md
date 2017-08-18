@@ -2,6 +2,8 @@
 
 ## Kuvaus
 
+[ASIO-kuvaus](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTMS0400&knro=&noclose=%20&lan=f)
+
 Kurssin alkupään kontaktitunneilla käydään läpi käytettävää teknologiaa ja koodaillaan yhdessä yhteistä harjoitustyötä. Loppuosa kurssista on oman harjoitustyön työstöä. Opettajalta saa apua joko tunneilla tai Slackin kautta.
 
 ## Arvostelu
