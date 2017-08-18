@@ -1,7 +1,9 @@
 # Kurssikuvaus ja arvostelu
 
 ## Kuvaus
-ghdfdg
+
+Kurssin alkupään kontaktitunneilla käydään läpi käytettävää teknologiaa ja koodaillaan yhdessä yhteistä harjoitustyötä. Loppuosa kurssista on oman harjoitustyön työstöä. Opettajalta saa apua joko tunneilla tai Slackin kautta.
+
 ## Arvostelu
 
 Kurssilla palautetaan harjoitustyö sekä loppuraportti. Harjoitustyö on jonkinlainen verkkosivusto/palvelu. Raportissa tulee pohtia seuraavia asioita:
