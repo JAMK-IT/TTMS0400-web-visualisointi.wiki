@@ -25,4 +25,4 @@ Kurssilla minimivaatimus on ottaa käyttöön jokin CSS-kirjasto. Vitosen työss
 | 2 | Yksinkertainen toteutus jossa on visuaalisuutta jo mietitty. Skaalautuu välttävästi. Tukee yleisimpiä selaimia hyvin. | Yksinkertainen portfoliosivu, css-kirjaston elementtejä muokattu omanlaiseksi |
 | 1 | Yksinkertainen toteutus, jossa käytetty valmiita elementtä copy-pastella. Skaalautuu välttävästi. Huono selaintuki. | CSS-kirjaston vakioelementit muokkaamatta |
 
-Taulukon arvostelu suuntaa-antava.
+Taulukon arvostelu suuntaa-antava. Opettajalta saa kysyessä arvion mihin suuntaan työ on kehittymässä.
