@@ -17,7 +17,7 @@ Kurssilla palautetaan harjoitustyö sekä loppuraportti. Harjoitustyö on jonkin
 
 Kurssilla minimivaatimus on ottaa käyttöön jokin CSS-kirjasto. Vitosen työssä tarvii verkkosivuston olla jo kattava, sekä käyttää edistyneitä teknologioita.
 
-| Arvosana | Tavoitteet | Tekniikka |
+| Arvosana | Tavoitteet | Esimerkkitekniikoita |
 |:---------|------------|-----------|
 | 5 | Haastava toteutus joka on näyttävä ja skaalautuu hyvin eri alustoille. Toteutus sisältää staattisen visualisoinnin lisäksi myös animaatiota. Käyttöliittymä on intuitiivinen. Opiskelija on käyttänyt CSS-kirjaston lisäksi CSS-esiprosessoria. Hyvä selaintuki. Versiohallintaa on ainakin kokeiltu. Raportoinnissa opiskelija osaa vertailla ja perustella valintojansa. | Verkkokauppasivusto, Bootstrap/Foundation, Flexbox, Polyfill, SASS/LESS, Google Material Design, GIT/SVN, etc. |
 | 4 | Näyttävä toteutus joka skaalautuu hyvin eri alustoille. Toteutus sisältää staattisen visualisoinnin lisäksi myös animaatiota ja käyttöliittymääkin on mietitty. Hyvä selaintuki. Versiohallintaa on ainakin kokeiltu. Raportoinnissa opiskelija osaa vertailla ja perustella valintojansa. | Verkkokauppasivusto, Flexbox, Polyfill, Bootstrap/Foundation, GIT/SVN |
