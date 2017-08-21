@@ -15,7 +15,7 @@ Kurssilla palautetaan harjoitustyö sekä loppuraportti. Harjoitustyö on jonkin
 - Yleisiä mietteitä työn kulusta
 - Arvosana-ehdotus itselle
 
-Kurssilla minimivaatimus on ottaa käyttöön jokin CSS-kirjasto. Vitosen työssä tarvii verkkosivuston olla jo kattava, sekä käyttää edistyneitä teknologioita.
+Kurssilla minimivaatimus on ottaa käyttöön jokin CSS-kirjasto ja toteuttaa responsiivinen verkkosivu. Vitosen työssä tarvii verkkosivuston olla jo kattava, toteutuksen oltava visuaalisesti näyttävä ja sisältää edistyneitä teknologioita.
 
 | Arvosana | Tavoitteet | Esimerkkitekniikoita |
 |:---------|------------|-----------|
