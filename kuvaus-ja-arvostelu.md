@@ -4,15 +4,15 @@
 
 [ASIO-kuvaus](https://asio.jamk.fi/pls/asio/asio_ectskuv1.kurssin_ks?ktun=TTMS0400&knro=&noclose=%20&lan=f)
 
-Kurssin alkupään kontaktitunneilla käydään läpi käytettävää teknologiaa ja koodaillaan yhdessä yhteistä harjoitustyötä. Loppuosa kurssista on oman harjoitustyön työstöä. Opettajalta saa apua joko tunneilla tai Slackin kautta.
+Kurssin alkupään kontaktitunneilla käydään läpi käytettävää teknologiaa ja koodaillaan yhdessä yhteistä harjoitustyötä oppien myös versionhallinan alkeet. Loppuosa kurssista on oman harjoitustyön työstöä. Opettajalta saa apua joko tunneilla tai Slackin kautta.
 
 ## Arvostelu
 
-Kurssilla palautetaan harjoitustyö sekä loppuraportti. Harjoitustyö on jonkinlainen verkkosivusto/palvelu. Raportissa tulee pohtia seuraavia asioita:
+Kurssilla palautetaan harjoitustyö sekä loppuraportti. Harjoitustyö on jonkinlainen verkkosivusto/palvelu, joka tuotetaan Githubin gh-pagesin päälle, jolloin voidaan palauttaa vain osoite projektiinsa. Dokumentaatio tulee olla GH/GL wikissä. Raportissa tulee pohtia seuraavia asioita:
 
-- Resurssit (ajankäyttö)
+- Resursointi (ajankäyttö)
 - Teknologiavalinnat
-- Yleisiä mietteitä työn kulusta
+- Yleisiä mietteitä työn kulusta ja mitä tuli opittua
 - Arvosana-ehdotus itselle
 
 Kurssilla minimivaatimus on ottaa käyttöön jokin CSS-kirjasto ja toteuttaa responsiivinen verkkosivu. Vitosen työssä tarvii verkkosivuston olla jo kattava, toteutuksen oltava visuaalisesti näyttävä ja sisältää edistyneitä teknologioita.
