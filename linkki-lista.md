@@ -8,7 +8,6 @@ Tässä dokumentissa toistaiseksi satunnaisessa järjestyksessä olevia hyödyll
 - https://www.w3schools.com/
 - https://caniuse.com/
 - https://css-tricks.com/
-- https://emmet.io/
 
 ## Verkkokurssit
 
@@ -29,4 +28,9 @@ Tässä dokumentissa toistaiseksi satunnaisessa järjestyksessä olevia hyödyll
 - https://try.github.io/
 - http://rogerdudler.github.io/git-guide/
 - https://guides.github.com/
+
+## Edistyneemmät teknologiat
+
+- http://slim-lang.com/
+- https://emmet.io/
  
