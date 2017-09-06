@@ -15,3 +15,8 @@ Jos sait yli 80% niin hieno tulos! Jos yli 50% niin ok, mutta jos alle niin kerr
 - https://try.github.io
 - https://guides.github.com
 - yhdessä...
+
+## Kotona
+
+- `git clone` oma repo kotiin harjoituksen vuoksi!
+- https://guides.github.com/
