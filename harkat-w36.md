@@ -13,5 +13,5 @@ Jos sait yli 80% niin hieno tulos! Jos yli 50% niin ok, mutta jos alle niin kerr
 
 - https://rogerdudler.github.io/git-guide/
 - https://try.github.io
-- https://guides.github.io
+- https://guides.github.com
 - yhdessä...
