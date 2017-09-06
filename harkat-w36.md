@@ -7,6 +7,8 @@ Tehdään yhdessä W3C:stä quizit ja katsellaan lähtötasoa:
 - https://www.w3schools.com/html/html_quiz.asp
 - https://www.w3schools.com/css/css_quiz.asp
 
+Jos sait yli 80% niin hieno tulos! Jos yli 50% niin ok, mutta jos alle niin kerrattavaa on vielä perusteissa.
+
 ## Git
 
 - guides...
