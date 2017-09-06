@@ -14,7 +14,7 @@ Jos sait yli 80% niin hieno tulos! Jos yli 50% niin ok, mutta jos alle niin kerr
 - https://rogerdudler.github.io/git-guide/
 - https://try.github.io
 - https://guides.github.com
-- Tehdään yhdessä repositoriot itselle jonne luodaan tyhjä projekti harjoitukseksi
+- Tehdään yhdessä github-repositoriot jonne "työnnetään" yhteisen harjoitystyön pohja
 
 ## Kotona
 
