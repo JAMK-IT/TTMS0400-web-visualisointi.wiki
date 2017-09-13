@@ -12,9 +12,9 @@ Tutustu seuraaviin dokkareihin:
 
 ## Yhteisen harjoitustyön aloitus
 
-Lähdetään harjoittelemaan semanttista rakennetta sekä responsiivista webbikehitystä seuraavanlaisella mallilla: ![](https://internetingishard.com/html-and-css/responsive-design/mobile-first-design-be30e4.png)
+Lähdetään harjoittelemaan semanttista rakennetta sekä responsiivista webbikehitystä seuraavan tutoriaalin avulla: https://internetingishard.com/html-and-css/responsive-design/
 
-Aloitetaan luonnollisesti mobiiliversiosta, joten tässä vaiheessa oleellisinta on tuo vasen reuna. Katsotaan kuinka pitkälle päästään.
+Aloitetaan homma yhdessä kirjoittamalla sivuston runko samalla kerraten HTML5:sen semanttista rakennetta, border-boxia ja GIT:in käyttöä. Mikäli olet etäopiskelija ja teet tämän etänä, voit lähteä suoraan tutoriaalin pariin. Muista kuitenkin semanttinen rakenne, ja committaa gittiin säännöllisesti pienen loogisen kokonaisuuden valmistuttua (esim. html-runko -> commit -> bodyn sisältö -> commit -> css runko -> commit -> jne...)
 
 ### GIT repositorion luonti
 
