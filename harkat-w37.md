@@ -12,7 +12,7 @@ Tutustu seuraaviin dokkareihin:
 
 ## Yhteisen harjoitustyön aloitus
 
-Aloitetaan tekemään harjoitustyötä yhdessä johonkin pisteeseen asti, jonka jälkeen loput tehdään itsenäisesti. 
+Aloitetaan tekemään harjoitustyötä yhdessä (runko ja css-pohja), jonka jälkeen loput tehdään itsenäisesti. 
 
 ### GIT repositorion luonti
 
