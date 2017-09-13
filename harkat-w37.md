@@ -33,5 +33,6 @@ Mikäli olet etäopiskelija ja teet tämän etänä, voit lähteä suoraan tutor
 
 ## Kotona
 
+- Tutustu dokkareihin ylempää
 - https://www.w3schools.com/html/ ja https://www.w3schools.com/css/ pitää olla käytynä läpi jos on vielä kerrattavaa HTML/CSS. Tätä kannattaa jatkossakin käyttää jos jokun asia unohtuu.
 - Tutoriaali loppuun jossei tunnilla kerennyt. Muista puskea gittiin! 
