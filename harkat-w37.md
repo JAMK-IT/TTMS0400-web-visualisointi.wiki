@@ -12,9 +12,7 @@ Tutustu seuraaviin dokkareihin:
 
 ## Yhteisen harjoitustyön aloitus
 
-Lähdetään harjoittelemaan semanttista rakennetta sekä responsiivista webbikehitystä seuraavan tutoriaalin avulla: https://internetingishard.com/html-and-css/responsive-design/
-
-Aloitetaan homma yhdessä kirjoittamalla sivuston runko samalla kerraten HTML5:sen semanttista rakennetta, border-boxia ja GIT:in käyttöä. Mikäli olet etäopiskelija ja teet tämän etänä, voit lähteä suoraan tutoriaalin pariin. Muista kuitenkin semanttinen rakenne, ja committaa gittiin säännöllisesti pienen loogisen kokonaisuuden valmistuttua (esim. html-runko -> commit -> bodyn sisältö -> commit -> css runko -> commit -> jne...)
+Aloitetaan tekemään harjoitustyötä yhdessä johonkin pisteeseen asti, jonka jälkeen loput tehdään itsenäisesti. 
 
 ### GIT repositorion luonti
 
@@ -22,6 +20,9 @@ Luo itsellesi Github-repositorio tämän linkin kautta: https://classroom.github
 
 Näin opettaja pääsee vakoilemaan, kuinka työ etenee. Ehkä voimme unohtaa koko Optimankin.
 
-### Kikkeliskokkelis
+### Tutoriaali
 
+Lähdetään harjoittelemaan semanttista rakennetta sekä responsiivista webbikehitystä seuraavan tutoriaalin avulla: https://internetingishard.com/html-and-css/responsive-design/
+
+Aloitetaan homma yhdessä kirjoittamalla sivuston runko samalla kerraten HTML5:sen semanttista rakennetta, border-boxia ja GIT:in käyttöä. Mikäli olet etäopiskelija ja teet tämän etänä, voit lähteä suoraan tutoriaalin pariin. Muista kuitenkin semanttinen rakenne, ja committaa gittiin säännöllisesti pienen loogisen kokonaisuuden valmistuttua (esim. html-runko -> commit -> bodyn sisältö -> commit -> css runko -> commit -> jne...)
 
