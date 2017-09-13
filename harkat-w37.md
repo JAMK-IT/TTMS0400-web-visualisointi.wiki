@@ -8,8 +8,7 @@ Tutustu seuraaviin dokkareihin:
 
 - https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5
 - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3
-- https://www.w3schools.com/html/html5_intro.asp
-- https://www.w3schools.com/css/css3_intro.asp
+- https://css-tricks.com/international-box-sizing-awareness-day/
 
 ## Yhteisen harjoitustyön aloitus
 
