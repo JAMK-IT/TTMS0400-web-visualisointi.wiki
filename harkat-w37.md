@@ -12,3 +12,7 @@ Tutustu seuraaviin dokkareihin:
 - https://www.w3schools.com/css/css3_intro.asp
 
 ## Yhteisen harjoitustyön aloitus
+
+Lähdetään harjoittelemaan semanttista rakennetta sekä responsiivista webbikehitystä seuraavanlaisella mallilla: ![](https://internetingishard.com/html-and-css/responsive-design/mobile-first-design-be30e4.png)
+
+Aloitetaan luonnollisesti mobiiliversiosta, joten tässä vaiheessa oleellisinta on tuo vasen reuna. Katsotaan kuinka pitkälle päästään.
