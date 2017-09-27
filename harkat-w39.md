@@ -22,5 +22,6 @@ TBA
 
 ## Kotona
 
-- Tutustu dokkareihin ylempää
+- Tutustu W3Schoolsin Responsive Web Design CSS-osuuteen, eli tästä eteenpäin: https://www.w3schools.com/css/css_rwd_intro.asp
 - Responsiivista harkkaa loppuun jossei tunnilla kerennyt. Muista puskea gittiin! 
+- Tutustu myös yllä oleviin dokkareihin omalla ajallasi
