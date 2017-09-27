@@ -19,7 +19,7 @@ Kopioi itsellesi [tästä tiedostosta](https://github.com/JAMK-IT/TTMS0400-web-v
 - Saat itse päättää sivun designin
    - Voit käyttää esim. [Google Fontteja](https://fonts.google.com/)
    - Värien päättämiseen esim. https://color.adobe.com
-- Pyri siihen, että isommalla ruudulla artikkeleita mahtuu enemmän vierekkäin, kun taas mobiilissa ne menevät allekkain
+- Pyri siihen, että esimerkiksi isommalla ruudulla artikkeleita mahtuu enemmän vierekkäin, kun taas mobiilissa ne menevät allekkain. Yritä myös saada <aside> sivupalkki sivuun isolla ruudulla, ja keksi mobiilissa joku muu ratkaisu sille
 - Tee joillekkin elementeille selkeä tyylivaihdos kun breakpoint vaihtuu
 - Vielä ei kuitenkaan tarvitse käyttää paljoa aikaa designiin ja tehdä hirveän upeata jälkeä, nyt olennaisinta on skaalautuvuus!
 - Testaa toimintaa eri selaimilla (Chrome, Firefox, IE ja IE:n muinais-ie-emulaattorit)
