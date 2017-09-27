@@ -2,6 +2,11 @@
 
 ## Flexbox ja Grid harkat
 
+Aloita tekemällä nämä harjoitukset:
+
+- http://flexboxfroggy.com/
+- http://cssgridgarden.com/
+
 ## Responsiivinen toteutus 
 
 Tee kansioosi harkka-w39.html ja toteuta seuraavanlainen responsiivinen sivupohja...
