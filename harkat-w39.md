@@ -15,6 +15,7 @@ Kopioi itsellesi [tästä tiedostosta](https://github.com/JAMK-IT/TTMS0400-web-v
    - Käytä esim. lempi loremipsumiasi
    - Voit myös lisätä itse omia elementtejä saitille, mutta elä poista alkuperäisiä
 - Käytä toteutukseen media queryjä (ainakin 3 breakpointtia). Käytä myös flexboxia, gridiä tai molempia. Elä käytä vielä mitään ulkopuolisia CSS-kirjastoja!
+   - **Aloita pienimmästä ruudunkoosta!**
 - Saat itse päättää sivun designin
    - Voit käyttää esim. [Google Fontteja](https://fonts.google.com/)
    - Värien päättämiseen esim. https://color.adobe.com
