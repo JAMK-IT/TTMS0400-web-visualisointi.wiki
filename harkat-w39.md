@@ -9,9 +9,17 @@ Aloita tekemällä nämä harjoitukset:
 
 ## Responsiivinen toteutus 
 
-Tee kansioosi harkka-w39.html (ja sille luonnollisesti myös oma tyylitiedosto) ja toteuta alla näkyvä yksinkertainen responsiivinen sivupohja. Käytä toteutukseen flexboxia, gridiä tai molempia. Elä käytä vielä mitään ulkopuolisia CSS-kirjastoja!
+Kopioi itsellesi [tästä tiedostosta](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/blob/master/harkka39.html) HTML-rakenne. Toteuta sen jälkeen yksinkertainen ja responsiivinen verkkosivu. 
 
-TBA
+- Lisää sivulle teksti- sekä kuvasisältö
+   - Käytä esim. lempi loremipsumiasi
+   - Voit myös lisätä itse omia elementtejä saitille, mutta elä poista alkuperäisiä
+- Käytä toteutukseen media queryjä (ainakin 3 breakpointtia). Käytä myös flexboxia, gridiä tai molempia. Elä käytä vielä mitään ulkopuolisia CSS-kirjastoja!
+- Saat itse päättää sivun designin
+   - Voit käyttää esim. [Google Fontteja](https://fonts.google.com/)
+   - Värien päättämiseen esim. https://color.adobe.com
+- Pyri siihen, että isommalla ruudulla artikkeleita mahtuu enemmän vierekkäin, kun taas mobiilissa ne menevät allekkain
+- Tee joillekkin elementeille selkeä tyylivaihdos kun breakpoint vaihtuu
 
 ## Kotona
 
