@@ -20,6 +20,8 @@ Kopioi itsellesi [tästä tiedostosta](https://github.com/JAMK-IT/TTMS0400-web-v
    - Värien päättämiseen esim. https://color.adobe.com
 - Pyri siihen, että isommalla ruudulla artikkeleita mahtuu enemmän vierekkäin, kun taas mobiilissa ne menevät allekkain
 - Tee joillekkin elementeille selkeä tyylivaihdos kun breakpoint vaihtuu
+- Vielä ei kuitenkaan tarvitse käyttää paljoa aikaa designiin ja tehdä hirveän upeata jälkeä, nyt olennaisinta on skaalautuvuus!
+- Testaa toimintaa eri selaimilla (Chrome, Firefox, IE ja IE:n muinais-ie-emulaattorit)
 
 ## Kotona
 
