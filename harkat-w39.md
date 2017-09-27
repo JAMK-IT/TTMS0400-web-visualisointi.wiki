@@ -9,7 +9,7 @@ Aloita tekemällä nämä harjoitukset:
 
 ## Responsiivinen toteutus 
 
-Tee kansioosi harkka-w39.html ja toteuta seuraavanlainen responsiivinen sivupohja...
+Tee kansioosi harkka-w39.html ja toteuta seuraavanlainen responsiivinen sivupohja. Käytä toteutukseen flexboxia, gridiä tai molempia. Elä käytä vielä mitään ulkopuolisia CSS-kirjastoja!
 
 TBA
 
