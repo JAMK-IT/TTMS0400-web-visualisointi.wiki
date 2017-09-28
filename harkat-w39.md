@@ -26,6 +26,10 @@ Kopioi itsellesi [tästä tiedostosta](https://github.com/JAMK-IT/TTMS0400-web-v
 
 ## Kotona
 
+- Etsi löydätkö itse verkosta jonkun esimerkin sivusta joka
+   - Ei ole suunniteltu skaalautuvaksi mutta toimii silti hyvin
+   - On suunniteltu skaalautuvaksi mutta toimii silti huonosti
+   - On suunniteltu skaalautuvaksi ja toimii tosi hyvin
 - Tutustu W3Schoolsin Responsive Web Design CSS-osuuteen, eli tästä eteenpäin: https://www.w3schools.com/css/css_rwd_intro.asp
 - Responsiivista harkkaa loppuun jossei tunnilla kerennyt. Muista puskea gittiin! 
 - Tutustu myös alla oleviin dokkareihin omalla ajallasi
