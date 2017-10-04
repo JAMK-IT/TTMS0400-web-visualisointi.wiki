@@ -43,7 +43,7 @@ Erilaisia mockup-työkaluja:
 
 ## Mockup-harjoitus
 
-...
+Tehdään itse valitulla mockup-sovelluksella mockup jostain keksitystä palvelusta mobiili-koossa, vähän niinkuin teimme yhdessä. Mockupissa pitäisi olla vähintään viisi(5) eri näkymää jotka on linkitetty buttoneilla toisiinsa.
 
 ### Oleellisia asioita jota mockupista pitäisi löytyä:
 - Eri nappuloiden toiminta visualisoidaan tekemällä siitä linkki toiseen näkymään
