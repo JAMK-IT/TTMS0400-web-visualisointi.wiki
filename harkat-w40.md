@@ -1,5 +1,21 @@
 # Harkat - Viikko 40
 
+## CSS-kirjasto/FW-harkka
+
+Etsi itsellesi mielenkiintoisia (esim. 1-5kpl) CSS-kirjastoja tai kokonaisia frontend-frameworkeja jota/joita voisit haluta käyttää myöhemmin henkilökohtaisessa työssäsi. Etsiessäsi näitä mieti mitä hyötyjä haluat saada kirjastolta/FW:ltä. Haluatko esimerkiksi:
+
+- Pientä apua visualisointiin
+- Ratkaisun responsiiviseen toteutukseen
+- Hyvän rungon isommalle projektille
+- Käyttää vain pientä apua
+- Perustaa koko työn esim. FW pohjalle ja lähteä tyylittelemään itse
+
+Mieti myös mikä kirjastossa/frameworkissa vaikuttaa hyvältä mielestäsi ja mikä huonolta. Mieti sisältääkö se liikaa tavaraa tarpeeseesi, sopivasti vai joudutko käyttää useampia kirjastoja.
+
+Nyt ei ole vielä tarkoitus tehdä lopullista valintaa henkilökohtaista harjoitustyötä varten, vaan ennemminkin tunnistamaan eri kirjastojen/fw:iden eri ominaisuuksia ja vertailemaan niitä keskenään. Henkilökohtaisen harjoitustyön loppuraportissa joudut vielä selventämään valintaasi tarkemmin.
+
+Kirjoita valintasi ja niistä pienet pohdinnat esimerkiksi repositoriosi README.md:hen, tai tee niille repositoriosi Wikiin oma sivu ja linkkaa tämä sivu README.md:hen niin että opettajan on helppo ne sieltä löytää!
+
 # Mockup-prototyyppi
 
 Mockup on yksinkertaistettuna käyttöliittymäehdotelma. Se voi olla nopea ja karkea paperille suhaistu luonnos, mutta se voi olla myös todella hiottu ja visuaalisesti valmis malli käyttöliittymästä.
@@ -25,9 +41,9 @@ Erilaisia mockup-työkaluja:
 - [Balsamiq](https://balsamiq.com/)
 - [Sketch](https://www.sketchapp.com/), [Adobe XD](http://landing.adobe.com/en/na/products/creative-cloud/comet/229818-notifyme.html), yms... (näitähän riittää)
 
-## Oma mockup-prototyyppi
+## Mockup-harjoitus
 
-Tämän kurssin puitteissa sinun tulee tehdä käyttöliittymäprototyyppi vaatimusmäärittelysi tueksi. Voit valita minkä tahansa mockup-työkalun. Useat vaativat rekisteröitymisen, joten käytä koulusähköpostia. Toimiva prototyyppi linkataan vaatimusmäärittelyyn ja myös ruudunkaappaus palvelun päänäkymästä olisi kiva löytyä sieltä.
+...
 
 ### Oleellisia asioita jota mockupista pitäisi löytyä:
 - Eri nappuloiden toiminta visualisoidaan tekemällä siitä linkki toiseen näkymään
@@ -39,7 +55,6 @@ Tämän kurssin puitteissa sinun tulee tehdä käyttöliittymäprototyyppi vaati
  - Väriteemaa voit etsiä esim: https://color.adobe.com/explore
 - Mockupin käyttö mobiililaitteella (Fluid-Ui esim.)
 - Eri työkalujen kokeilu
-
 
 ## Lisälinkkejä UX/mockup-hommista
 
