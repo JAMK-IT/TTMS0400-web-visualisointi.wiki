@@ -17,8 +17,18 @@ Nyt olisi tarkoitus lähteä tyylittelemään aikaisempaa responsiivista toteutu
 ```
 <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta/css/bootstrap.min.css" integrity="sha384-/Y6pD6FV/Vv2HJnA6t+vslU6fwYXjCFtcEpHbNJ0lyAFsXTsjBbfaDjzALeQsN6M" crossorigin="anonymous">
 ```
+Sitten vain [Boostrapin dokumentaatio](https://getbootstrap.com/docs/4.0/) auki ja toteuttamaan tyylejä. Sinun tarvitsee lisätä sivuun hiukan sisältöä, että pääset käyttämään kattavasti Bootstrapin eri tyylejä. Hyvä tapa on esimerkiksi tehdä jonkinlainen monipuolinen Contact-formi johon voit lisätä nappuloita ja namiskoita. Myös navigaatio on hyvä tässä!
 
+### Vaatimukkset
 
+Työssä pitäisi olla käytetty eri Bootstrapin tyylejä **ainakin** seuraaville elementeille
+- Typografia
+- Formit
+- Kuvat
+- Buttonit
+- Navigaatio
+
+Kokeile myös muitakin! On hyvä tietää mitä kaikkea BS:llä (tai vastaavalla frameworkilla) voi tehdä ennen varsinaista itsenäistä harjoitustyötä.
 
 ## Harjoitus: Bootstrap-teeman käyttöönotto
 
