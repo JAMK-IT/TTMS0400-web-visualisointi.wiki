@@ -21,10 +21,10 @@ Sitten vain [Boostrapin dokumentaatio](https://getbootstrap.com/docs/4.0/) auki 
 
 Työssä pitäisi olla käytetty eri Bootstrapin tyylejä **ainakin** seuraaville elementeille
 - Typografia
-- Formit
 - Kuvat
-- Buttonit
 - Navigaatio
+- Formit
+- Buttonit
 
 Kokeile myös muitakin! On hyvä tietää mitä kaikkea BS:llä (tai vastaavalla frameworkilla) voi tehdä ennen varsinaista itsenäistä harjoitustyötä.
 
