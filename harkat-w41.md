@@ -18,9 +18,15 @@ Nyt olisi tarkoitus lähteä tyylittelemään aikaisempaa responsiivista toteutu
 <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta/css/bootstrap.min.css" integrity="sha384-/Y6pD6FV/Vv2HJnA6t+vslU6fwYXjCFtcEpHbNJ0lyAFsXTsjBbfaDjzALeQsN6M" crossorigin="anonymous">
 ```
 
+
+
 ## Harjoitus: Bootstrap-teeman käyttöönotto
 
 Tee nyt `harkka-w41` kansion sisälle toinen kansio nimellä `bs-teema`. Ota myös sinne kopio viikolla 39 aloitetusta responsiivisesta verkkosivutoteutuksesta.
 
+
 ## Hyödyllisiä linkkejä
 
+- https://getbootstrap.com/docs/4.0/
+- https://hackerthemes.com/bootstrap-cheatsheet
+- http://anvoz.github.io/bootstrap-tldr/
