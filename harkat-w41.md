@@ -9,7 +9,11 @@ Huomioita:
 
 ## Harjoitus: Bootstrap vakiotyylit
 
+Tee itsellesi working directoryysi uusi kansio nimellä `harkka-w41` ja sen sisälle kansio `bs-vakio-teemat`. Ota sinne kopio viikolla 39 aloitetusta responsiivisesta verkkosivutoteutuksesta.
+
 ## Harjoitus: Bootstrap-teeman käyttöönotto
+
+Tee nyt `harkka-w41` kansion sisälle toinen kansio nimellä `bs-teema`. Ota myös sinne kopio viikolla 39 aloitetusta responsiivisesta verkkosivutoteutuksesta.
 
 ## Hyödyllisiä linkkejä
 
