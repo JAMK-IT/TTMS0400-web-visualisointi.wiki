@@ -6,6 +6,7 @@ Huomioita:
 - Mikäli sinulla on vielä responsiivinen toteutus kesken, tee se eka loppuun
    - Katso vaatimukset [vko 39 harjoituksesta](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/harkat-w39#responsiivinen-toteutus)
 - Mikäli olet tehnyt omat hienot tyylit sivullesi, tee sivusta kopio ja säästä alkuperäinen
+- Muista committaa usein!
 
 ## Harjoitus: Bootstrap vakiotyylit
 
