@@ -34,7 +34,11 @@ Tämän harjoituksen tehtyäsi huomaat kuinka helppo ja nopea on toteuttaa jo vi
 
 Tee nyt `harkka-w41` kansion sisälle toinen kansio nimellä `bs-teema`. Ota myös sinne kopio viikolla 39 aloitetusta responsiivisesta verkkosivutoteutuksesta.
 
-Tässä harjoituksessa, teemasta riippuen, saatat joutua lataamaan Bootstrapin omaan projektihakemistoosi.
+Lähde nyt etsimään verkosta ilmainen Bootstrap teema ja toteuta sama sivu uusiksi käyttäen tätä teemaa. Näitä teemoja löytyy paljon ilmaisena. Huomaa BS versio! Jotkut teemat käyttävät vanhempaa Bootstrapia, lataa silloin vanhempi käyttöösi. Tässä harjoituksessa, teemasta riippuen, saatat joutua lataamaan Bootstrapin omaan projektihakemistoosi.
+
+Esimerkkisivu mistä teemoja voi lähteä tutkimaan: https://startbootstrap.com/
+
+Tässäkään harjoituksessa ei ole vielä tarkoitus lähteä toteuttamaan omaa designia, vaan ottaa käyttöön nopeasti joku valmis design. Mieti taas Olli Opiskelijan tilannetta! Ollia ei kiinnosta webbikehitys paljoa, hän haluaa vaan saada nopeasti ja vaivattomasti ammattimaisen näköisen webbikäyttöliittymän. Tässä Bootstrap-teemat tulevat apuun.
 
 ## Hyödyllisiä linkkejä
 
