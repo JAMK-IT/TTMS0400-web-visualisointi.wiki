@@ -46,3 +46,4 @@ Tässäkään harjoituksessa ei ole vielä tarkoitus lähteä toteuttamaan omaa 
 - https://hackerthemes.com/bootstrap-cheatsheet
 - http://anvoz.github.io/bootstrap-tldr/
 - https://startbootstrap.com/
+- https://bootstrapmade.com/
