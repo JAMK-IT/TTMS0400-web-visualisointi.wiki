@@ -19,8 +19,6 @@ Nyt olisi tarkoitus lähteä tyylittelemään aikaisempaa responsiivista toteutu
 ```
 Sitten vain [Boostrapin dokumentaatio](https://getbootstrap.com/docs/4.0/) auki ja toteuttamaan tyylejä. Sinun tarvitsee lisätä sivuun hiukan sisältöä, että pääset käyttämään kattavasti Bootstrapin eri tyylejä. Hyvä tapa on esimerkiksi tehdä jonkinlainen monipuolinen Contact-formi johon voit lisätä nappuloita ja namiskoita. Myös navigaatio on hyvä tässä!
 
-### Vaatimukkset
-
 Työssä pitäisi olla käytetty eri Bootstrapin tyylejä **ainakin** seuraaville elementeille
 - Typografia
 - Formit
