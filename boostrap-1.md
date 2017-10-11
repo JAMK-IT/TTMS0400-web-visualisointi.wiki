@@ -4,7 +4,10 @@
 
 Lue tämän sivun dokumentaatio tarkasti: https://getbootstrap.com/docs/3.3/getting-started/
 
-Muista käyttää tätä templatea kun lähdet kehittämään verkkosivuja BS kanssa: `<!DOCTYPE html>
+Muista käyttää tätä templatea kun lähdet kehittämään verkkosivuja BS kanssa: 
+
+```
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
@@ -31,4 +34,5 @@ Muista käyttää tätä templatea kun lähdet kehittämään verkkosivuja BS ka
     <!-- Include all compiled plugins (below), or include individual files as needed -->
     <script src="js/bootstrap.min.js"></script>
   </body>
-</html>`
+</html>
+```
