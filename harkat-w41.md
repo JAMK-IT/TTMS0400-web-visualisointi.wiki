@@ -12,6 +12,9 @@ Huomioita:
 
 Tee itsellesi working directoryysi uusi kansio nimellä `harkka-w41` ja sen sisälle kansio `bs-vakio-teemat`. Ota sinne kopio viikolla 39 aloitetusta responsiivisesta verkkosivutoteutuksesta.
 
+Nyt olisi tarkoitus lähteä tyylittelemään aikaisempaa responsiivista toteutusta käyttäen Bootstrapin vakiotyylimäärrittelyjä. Tässä harjoituksessa sinulle riittää Bootstrapin linkittäminen suoraan verkosta `<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta/css/bootstrap.min.css" integrity="sha384-/Y6pD6FV/Vv2HJnA6t+vslU6fwYXjCFtcEpHbNJ0lyAFsXTsjBbfaDjzALeQsN6M" crossorigin="anonymous">
+`
+
 ## Harjoitus: Bootstrap-teeman käyttöönotto
 
 Tee nyt `harkka-w41` kansion sisälle toinen kansio nimellä `bs-teema`. Ota myös sinne kopio viikolla 39 aloitetusta responsiivisesta verkkosivutoteutuksesta.
