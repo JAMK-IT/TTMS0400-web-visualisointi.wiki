@@ -28,6 +28,8 @@ Työssä pitäisi olla käytetty eri Bootstrapin tyylejä **ainakin** seuraavill
 
 Kokeile myös muitakin! On hyvä tietää mitä kaikkea BS:llä (tai vastaavalla frameworkilla) voi tehdä ennen varsinaista itsenäistä harjoitustyötä.
 
+Tämän harjoituksen tehtyäsi huomaat kuinka helppo ja nopea on toteuttaa jo visuaalisesti ammattimaisen näköistä jälkeä koskematta kummemmin vielä designiin itse. Mieti tilannetta että Olli Ohjelmoija haluaa tehdä nopeasti ohjelmalleen webbikäyttöliittymän. On paljon parempi että Olli käyttää EDES Bootstrapin vakiotyylejä, kun että lyö html-elementtejä raakana käyttöliittymään!
+
 ## Harjoitus: Bootstrap-teeman käyttöönotto
 
 Tee nyt `harkka-w41` kansion sisälle toinen kansio nimellä `bs-teema`. Ota myös sinne kopio viikolla 39 aloitetusta responsiivisesta verkkosivutoteutuksesta.
