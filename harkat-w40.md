@@ -16,7 +16,7 @@ Nyt ei ole vielä tarkoitus tehdä lopullista valintaa henkilökohtaista harjoit
 
 Kirjoita valintasi ja niistä pienet pohdinnat esimerkiksi repositoriosi README.md:hen, tai tee niille repositoriosi Wikiin oma sivu ja linkkaa tämä sivu README.md:hen niin että opettajan on helppo ne sieltä löytää!
 
-# Mockup-prototyyppi
+## Mockup-prototyyppi
 
 Mockup on yksinkertaistettuna käyttöliittymäehdotelma. Se voi olla nopea ja karkea paperille suhaistu luonnos, mutta se voi olla myös todella hiottu ja visuaalisesti valmis malli käyttöliittymästä.
 
