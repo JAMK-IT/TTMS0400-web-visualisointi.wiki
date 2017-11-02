@@ -4,7 +4,7 @@ CSS-animaatiot on hyvä tapa lisätä pientä liikettä ja luonnollista siirtym�
 
 CSS:ässä animointia voidaan toteuttaa `transition` sekä `animation` propertyillä. Hyvin useissa tapauksissa `transition` riittää, mutta monimutkaisempaa liikettä halutessa joudutaan käyttämään `animation` propertyä.
 
-Tässä on hyvä kaksiosainen videosarja css-animoinnista:
+Tässä on tosi hyvä kaksiosainen videosarja CSS-animoinnista, johon kannattaa ehdottomasti uhrata se 45min elämästäsi:
 
 Part 1: https://youtu.be/8kK-cA99SA0  
 Part 2: https://youtu.be/f1WMjDx4snI
