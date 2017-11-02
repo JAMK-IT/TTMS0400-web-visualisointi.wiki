@@ -1,5 +1,5 @@
 # Harkat - Viikko 44
 
-## Harjoitus: Bootstrap-teeman käyttöönotto
+## Transition-harkka
 
-## Hyödyllisiä linkkejä
+## Animation-harkka
