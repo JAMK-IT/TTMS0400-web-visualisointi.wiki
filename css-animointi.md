@@ -4,6 +4,12 @@ CSS-animaatiot on hyvä tapa lisätä pientä liikettä ja luonnollista siirtym�
 
 CSS-animaatiossa on paljon hyviä puolia muihin animointitekniikoihin. Ne ovat helppoja ja nopeita tehdä, ne ovat kevyitä laitteille verrattuna esimerkiksi Javascriptiin ja ne antaa selaimen hallita suoritusta (performance, perffi).
 
+## Material Design
+
+Material Design on googlen kehittämä suunnittelutapa (design language) jossa pyritään luomaan mahdollisimman luonnollinen tapa esittää eri elementtejä web-laitteilla. Material Design pitää sisällään paljon ohjeistusta esimerkiksi siitä kuinka animaatioita tulisi toteuttaa. Tutki läpi Material Designin ohjeistukset täältä: 
+
+https://material.io/guidelines/
+
 ## Hyödyllisiä linkkejä
 
 - https://www.w3schools.com/css/css3_animations.asp
