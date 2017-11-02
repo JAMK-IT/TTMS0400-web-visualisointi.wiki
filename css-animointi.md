@@ -19,7 +19,7 @@ https://material.io/guidelines/
 
 ## Harkat
 
-Siirry [tästä]() tämän viikon harkkoihin. Koittakaa saada myös rästissä olevat Bootstrap-harkat tehtyä, niin päästään pian siirtymään henkilökohtaisen harjoitustyön työstämiseen.
+Siirry [tästä](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/harkat-w44) tämän viikon harkkoihin. Koittakaa saada myös rästissä olevat Bootstrap-harkat tehtyä, niin päästään pian siirtymään henkilökohtaisen harjoitustyön työstämiseen.
 
 ## Hyödyllisiä linkkejä
 
