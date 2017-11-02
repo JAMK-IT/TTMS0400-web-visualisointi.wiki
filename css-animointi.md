@@ -2,7 +2,7 @@
 
 CSS-animaatiot on hyvä tapa lisätä pientä liikettä ja luonnollista siirtymää tilojen välille. Hyvin tyypillinen paikka missä animaatioita käytetään on esimerkiksi nappulat, dropdown menut, form-elementit sekä muut joissa tapahtuu tilojen muutoksia. Tyypillisesti nämä ovat käyttöliittymäelementtejä. Käyttäjälle tulee antaa "rerponse" tekemistään toiminnoista. On aina hyvä tehdä liikkeestä luonnollista eikä lineaarista tai "töksähtävää".
 
-CSS:ässä animointia voidaan toteuttaa `transition` sekä `animation` propertyillä. Hyvin useissa tapauksissa `transition` riittää, mutta monimutkaisempaa liikettä halutessa joudutaan käyttämään `animation` propertyä.
+CSS:ässä animointia voidaan toteuttaa `transition` sekä `animation` ominaisuuksilla. Hyvin useissa tapauksissa `transition` riittää, mutta monimutkaisempaa liikettä halutessa joudutaan käyttämään `animation` ominaisuutta.
 
 Tässä on tosi hyvä kaksiosainen videosarja CSS-animoinnista, johon kannattaa ehdottomasti uhrata se 45min elämästäsi:
 
