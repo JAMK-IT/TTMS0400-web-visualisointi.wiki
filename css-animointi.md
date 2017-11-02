@@ -6,7 +6,7 @@ CSS-animaatiossa on paljon hyviä puolia muihin animointitekniikoihin. Ne ovat h
 
 ## Material Design
 
-Material Design on googlen kehittämä suunnittelutapa (design language) jossa pyritään luomaan mahdollisimman luonnollinen tapa esittää eri elementtejä web-laitteilla. Material Design pitää sisällään paljon ohjeistusta esimerkiksi siitä kuinka animaatioita tulisi toteuttaa. Tutki läpi Material Designin ohjeistukset täältä: 
+Material Design on Googlen kehittämä suunnittelutapa (design language) jossa pyritään luomaan mahdollisimman luonnollinen tapa esittää sovelluksen eri elementtejä ja tapahtumia. Material Design pitää sisällään paljon ohjeistusta esimerkiksi siitä kuinka animaatioita tulisi toteuttaa. Tutki läpi Material Designin ohjeistukset täältä: 
 
 https://material.io/guidelines/
 
