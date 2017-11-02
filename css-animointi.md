@@ -10,6 +10,10 @@ Material Design on Googlen kehittämä suunnittelutapa (design language) jossa p
 
 https://material.io/guidelines/
 
+## Harkat
+
+Siirry [tästä]() tämän viikon harkkoihin. Koittakaa saada myös rästissä olevat Bootstrap-harkat tehtyä, niin päästään pian siirtymään henkilökohtaisen harjoitustyön työstämiseen.
+
 ## Hyödyllisiä linkkejä
 
 - https://www.w3schools.com/css/css3_animations.asp
