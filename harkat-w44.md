@@ -12,7 +12,7 @@ Voit palauttaa työn tekemällä itselle oman Penin ja pasteemalla sen Github-re
 
 ## Animation-harkka
 
-Avaa taas seuraava Pen, kopioi se itselleis ja animoi kytkimen toiminta käyttäen keyframeja (0%, 25%, 50%, 75%, 100%). Katso esimerkkiä opettajan hienosta kytkimestä: **TÄHÄN HIENO GIFFI :___))**
+Avaa taas seuraava Pen, kopioi se itselleis ja animoi kytkimen toiminta käyttäen keyframeja (0%, 25%, 50%, 75%, 100%). Katso esimerkkiä opettajan hienosta kytkimestä: [Pallo.gif](https://i.imgur.com/SCGrkB2.gifv)
 
 https://codepen.io/paavonelimarkka/pen/jabgpb?editors=1100
 
