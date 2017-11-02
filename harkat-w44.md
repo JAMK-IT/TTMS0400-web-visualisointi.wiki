@@ -1,6 +1,6 @@
 # Harkat - Viikko 44
 
-Tässä parit pienet harkat liittyen CSS:n `transition` ja `animation` ominaisuuksiin. Suosittelen näissä harkoissa käyttämään suoraan Codepeniä, niin ei tarvitse kokonaista html-leiskaa lähteä tekemään harkkoja varten!
+Tässä parit pienet harkat liittyen CSS:n `transition` ja `animation` ominaisuuksiin. Suosittelen näissä harkoissa käyttämään suoraan Codepeniä, niin ei tarvitse kokonaista html-leiskaa lähteä tekemään harkkoja varten! Ota silti varmuudeksi vaikka johonkin tekstitiedostoon talteen tuotoksesi.
 
 ## Transition-harkka
 
