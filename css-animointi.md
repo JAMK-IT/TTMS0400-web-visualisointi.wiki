@@ -1,8 +1,8 @@
 # CSS-animaatiot
 
-CSS-animaatiot on hyvä tapa lisätä pientä liikettä ja luonnollista siirtymää tilojen välille. Hyvin tyypillinen paikka missä animaatioita käytetään on esimerkiksi nappulat, dropdown menut ynnä muut. On aina hyvä tehdä liikkeestä luonnollista eikä lineaarista tai "töksähtävää".
+CSS-animaatiot on hyvä tapa lisätä pientä liikettä ja luonnollista siirtymää tilojen välille. Hyvin tyypillinen paikka missä animaatioita käytetään on esimerkiksi nappulat, dropdown menut, form-elementit sekä muut joissa tapahtuu tilojen muutoksia. Tyypillisesti nämä ovat käyttöliittymäelementtejä. Käyttäjälle tulee antaa "rerponse" tekemistään toiminnoista. On aina hyvä tehdä liikkeestä luonnollista eikä lineaarista tai "töksähtävää".
 
-CSS-animaatiossa on paljon hyviä puolia muihin animointitekniikoihin. Ne ovat helppoja ja nopeita tehdä, ne ovat kevyitä laitteille verrattuna esimerkiksi Javascriptiin ja ne antaa selaimen hallita suoritusta (performance, perffi).
+CSS-animaatiossa on paljon hyviä puolia muihin animointitekniikoihin. Ne ovat helppoja ja nopeita tehdä, ne ovat kevyitä laitteille verrattuna esimerkiksi JavaScriptiin ja ne antaa selaimen hallita suoritusta (performance, perffi).
 
 ## Material Design
 
