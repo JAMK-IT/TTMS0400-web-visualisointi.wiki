@@ -6,7 +6,7 @@ CSS:ässä animointia voidaan toteuttaa `transition` sekä `animation` propertyi
 
 Tässä on hyvä kaksiosainen videosarja css-animoinnista:
 
-Part 1: https://youtu.be/8kK-cA99SA0
+Part 1: https://youtu.be/8kK-cA99SA0  
 Part 2: https://youtu.be/f1WMjDx4snI
 
 CSS-animaatiossa on paljon hyviä puolia muihin animointitekniikoihin. Ne ovat helppoja ja nopeita tehdä, ne ovat kevyitä laitteille verrattuna esimerkiksi JavaScriptiin ja ne antaa selaimen hallita suoritusta (performance, perffi).
