@@ -14,6 +14,8 @@ Voit palauttaa työn tekemällä itselle oman Penin ja pasteemalla sen Github-re
 
 Avaa taas seuraava Pen, kopioi se itselleis ja animoi kytkimen toiminta käyttäen keyframeja (0%, 25%, 50%, 75%, 100%). Katso esimerkkiä opettajan hienosta kytkimestä: ![](https://i.imgur.com/SCGrkB2.gif)
 
+Jos sinulla on jokin parempi idea, mitä voisit animoida portaallisesti, tee vaan ihan oma! Tollainen kytkin ei välttämättä ole paras esimerkki portaallisesta animoinnista :D
+
 https://codepen.io/paavonelimarkka/pen/jabgpb?editors=1100
 
 Ja taas kerran, palautus onnistuu pasteemalla Penin osoite README.md:hen omaan repoon, tai sitten uusi html-dokkari!
