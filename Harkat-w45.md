@@ -16,6 +16,7 @@ Etsi googlen kuvahausta seuraavien yritysten logot, lataa ne Inkscapeen referens
 ![](https://upload.wikimedia.org/wikipedia/commons/e/ee/Logo_brand_Adidas.png)
 ![](https://upload.wikimedia.org/wikipedia/commons/3/36/McDonald%27s_Golden_Arches.svg)
 ![](https://upload.wikimedia.org/wikipedia/commons/c/cb/Electrolux_logo_CR.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Adobe_Systems_Logo_002.svg/800px-Adobe_Systems_Logo_002.svg.png)
 
 ## Animation-harkka
 
