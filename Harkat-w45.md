@@ -4,7 +4,7 @@ INK  S C A P E
 
 ## Bezier Toolin harjoittelu
 
-Etsi googlen kuvahausta seuraavien yritysten logot, lataa ne Inkscapeen referenssiksi ja kopioi ne päälle piirtämällä käyttäen Bezier sekä Path Edit työkaluja. 
+Etsi googlen kuvahausta seuraavien yritysten logot, lataa ne Inkscapeen referenssiksi ja kopioi ne päälle piirtämällä käyttäen Bezier sekä Path Edit työkaluja. Typografiaa ei tarvitse yrittää kopioida jossei halua.
 
 - LG
 - ADIDAS
