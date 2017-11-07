@@ -15,6 +15,7 @@ Etsi googlen kuvahausta seuraavien yritysten logot, lataa ne Inkscapeen referens
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/LG_logo_%282015%29.svg/500px-LG_logo_%282015%29.svg.png)
 ![](https://upload.wikimedia.org/wikipedia/commons/e/ee/Logo_brand_Adidas.png)
 ![](https://upload.wikimedia.org/wikipedia/commons/3/36/McDonald%27s_Golden_Arches.svg)
+![](https://upload.wikimedia.org/wikipedia/commons/c/cb/Electrolux_logo_CR.jpg)
 
 ## Animation-harkka
 
