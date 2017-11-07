@@ -1,6 +1,10 @@
 # Harkat - Viikko 45
 
-INK  S C A P E
+Lähetään harjoittelemaan Inkscapen käyttöä. Opettaja näyttää alkuun Inkscapen perus käyttöliittymän ja pari käyttöliittymäkikkaa.
+
+## Yhteinen harjoitus
+
+Käydään [tästä](https://www.gamasutra.com/blogs/ChrisHildenbrand/20111015/90415/2D_Game_Art_For_Programmers__Part_1_updated.php) tutoriaalisarjasta ensimmäinen osa yhdessä läpi ennenkä lähdetään itsenäisesti harjoittelemaan Inkscapen käyttöä. Tutoriaalissa opitaan kuinka pelkillä perusmuodoilla pystytään luomaan jo hyvännäköistä grafiikkaa. Opitaan kuinka esim fill ja stroke toimii. Opitaan käyttämään alignment-valikkoa. Opitaan myös kuinka upea juttu grouppaaminen ja dublikaattien luonti on! 
 
 ## Bezier Toolin harjoittelu
 
