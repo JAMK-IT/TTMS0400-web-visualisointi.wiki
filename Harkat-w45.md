@@ -12,7 +12,7 @@ Etsi googlen kuvahausta seuraavien yritysten logot, lataa ne Inkscapeen referens
 - Electrolux-
 - Adobe
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/LG_symbol.svg/2000px-LG_symbol.svg.png) 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/LG_logo_%282015%29.svg/500px-LG_logo_%282015%29.svg.png) 
 
 ## Animation-harkka
 
