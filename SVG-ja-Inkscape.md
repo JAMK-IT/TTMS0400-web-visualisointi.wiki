@@ -12,6 +12,8 @@ Vektorigrafiikka toimii kun esitettävä asia on yksinkertaisia ja suht terävi�
 
 https://youtu.be/tq68cNkLoRw
 
+SVG:tä voidaan myös kirjoittaa "käsin" tai koodin avulla. Tämä voi olla hyödyllistä esimerkiksi käyttöliittymäelementtien piirrossa tai pelillisissä sovelluksissa.
+
 ## Inkscape
 
 Inkscape on vapaan lähdekoodin ohjelma vektorigrafiikan tekoon. Se on vapaan lähdekoodin ohjelmaksi yllättävän tehokas verraten esim. Adobe Illustratoriin! Se on ilmaiseksi asennettavissa useille eri alustoille.
