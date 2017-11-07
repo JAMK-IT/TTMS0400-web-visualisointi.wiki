@@ -14,4 +14,8 @@ https://youtu.be/tq68cNkLoRw
 
 ## Inkscape
 
+Inkscape on vapaan lähdekoodin ohjelma vektorigrafiikan tekoon. Se on vapaan lähdekoodin ohjelmaksi yllättävän tehokas verraten esim. Adobe Illustratoriin! Se on ilmaiseksi asennettavissa useille eri alustoille.
+
+Alla video jossa käydään läpi käyttöliittymä ja osan yksinkertaisimmista työkaluista. Inkscapessa (ja esim. Illustratorissa) hienoa on se, että yhden työkalun opittua toimii samat periaatteet kaikkiin muihinkin työkaluihin. Ehdottomasti hyödyllisin työkalu jota vektorigrafiikan teossa käytetään on Bezier Tool jolla piirretään muotoja joita voidaan muokata jälkeenpäin.
+
 https://youtu.be/zUIOEXssTSE
