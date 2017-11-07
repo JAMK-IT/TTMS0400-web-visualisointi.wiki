@@ -4,7 +4,7 @@ Tällä kerralla opettelemme mitä hyötyjä vektorigrafiikasta on, kuinka se to
 
 ## SVG
 
-SVG (Scalable Vector Graphics) grafiikka on nimensä mukaisesti skaalautuvaa vektorigrafiikkaa. Se perustuu XML:ään, ja sitä voidaan animoida esimerkiksi CSS:llä. Nykyselaimet tukevat SVG:tä jo hyvin, joten ei ole paljoa syitä olla käyttämättä SVG-grafiikkaa silloin kun se tarkoitukseen sopii.
+SVG (Scalable Vector Graphics) grafiikka on nimensä mukaisesti skaalautuvaa vektorigrafiikkaa. Se perustuu XML:ään, ja sitä voidaan hallita CSS:llä (esim. animaatiot ja media queryt). Nykyselaimet tukevat SVG:tä jo hyvin, joten ei ole paljoa syitä olla käyttämättä SVG-grafiikkaa silloin kun se tarkoitukseen sopii.
 
 Vektori- ja pikseligrafiikka eroaa toisistaan siten, että vektorigrafiikka on skaalattavissa postimerkistä kerrostalon seinälle - kun taas pikseligrafiikka ei. Jos otat 400x400 kokoisen jpg-kuvan netistä ja venytät sen koko näytön kokoiseksi, tulee kuvasta epäselvää muhjua ja ääriviivat katoavat.
 
