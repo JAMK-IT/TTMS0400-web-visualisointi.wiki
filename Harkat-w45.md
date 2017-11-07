@@ -16,6 +16,8 @@ Etsi googlen kuvahausta seuraavien yritysten logot, lataa ne Inkscapeen referens
 ![](https://upload.wikimedia.org/wikipedia/commons/c/cb/Electrolux_logo_CR.jpg)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Adobe_Systems_Logo_002.svg/800px-Adobe_Systems_Logo_002.svg.png)
 
+(logoille asetetaan guidelinet, eli suojavälit, mitä opettaja on tässä rikkonut törkeästi)
+
 Tallenna tulokset SVG:nä ja upi ne gittirepositorioosi.
 
 ## Oman kuvan tuottaminen
