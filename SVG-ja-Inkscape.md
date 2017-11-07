@@ -23,6 +23,9 @@ SVG:tä voidaan myös kirjoittaa "käsin" tai koodin avulla. Tämä voi olla hy�
 
 Inkscape on vapaan lähdekoodin ohjelma vektorigrafiikan tekoon. Se on vapaan lähdekoodin ohjelmaksi yllättävän tehokas verraten esim. Adobe Illustratoriin! Se on ilmaiseksi asennettavissa useille eri alustoille.
 
-Alla video jossa käydään läpi käyttöliittymä ja osan yksinkertaisimmista työkaluista. Inkscapessa (ja esim. Illustratorissa) hienoa on se, että yhden työkalun opittua toimii samat periaatteet kaikkiin muihinkin työkaluihin. Ehdottomasti hyödyllisin työkalu jota vektorigrafiikan teossa käytetään on Bezier Tool jolla piirretään muotoja joita voidaan muokata jälkeenpäin.
+Inkscapessa (ja esim. Illustratorissa) hienoa on se, että yhden työkalun opittua toimii samat periaatteet kaikkiin muihinkin työkaluihin. Ehdottomasti hyödyllisin työkalu jota vektorigrafiikan teossa käytetään on Bezier Tool jolla piirretään muotoja joita voidaan muokata jälkeenpäin.
 
+Meidän yhteisessä Inkscape-harkassa käydään käyttöliittymä nopeasti läpi ja lähdetään harjoittelemaan suoraan Bezier Toolin ja Path Editor työkalun käyttöä. Erittäin hyvä tapa on myös muistaa Groupata ja tehdä paljon kopioita työstään!
+
+Alla video jossa käydään läpi Inkscapen perus käyttöliittymäelementit ja pari työkalua:
 https://youtu.be/zUIOEXssTSE
