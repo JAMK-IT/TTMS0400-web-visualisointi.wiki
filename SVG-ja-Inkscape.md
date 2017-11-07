@@ -10,6 +10,8 @@ SVG (Scalable Vector Graphics) grafiikka on nimensä mukaisesti skaalautuvaa vek
 
 Vektori- ja rasterigrafiikka (opettaja saattaa sanoa pikseligrafiikka) eroaa toisistaan siten, että vektorigrafiikka on skaalattavissa postimerkistä kerrostalon seinälle - kun taas rasterigrafiikka ei. Jos otat 400x400 kokoisen jpg-kuvan netistä ja venytät sen koko näytön kokoiseksi, tulee kuvasta epäselvää muhjua ja ääriviivat katoavat.
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Bitmap_VS_SVG.svg/512px-Bitmap_VS_SVG.svg.png) *   
+
 Vektorigrafiikka toimii kun esitettävä asia on yksinkertaisia ja suht teräviä muotoja (esim. logot, nappulat, kuviot yms) kun taas rasterigrafiikkaa joudutaan käyttämään esimerkiksi valokuvissa.
 
 Koska SVG grafiikka perustuu XML-formaattiin, eli tekstiin, sen saa pakkaamalla erittäin pieneksi. Tälle tuskin on kuitenkaan tarvetta sillä SVG-kuvat ovat tyypillisesti rasterikuvia pienempiä.
@@ -18,8 +20,7 @@ Eräs erittäin oleellinen seikka verrattuna rasterigrafiikkaan on se että kosk
 
 https://www.youtube.com/watch?v=af4ZQJ14yu8
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Bitmap_VS_SVG.svg/512px-Bitmap_VS_SVG.svg.png)  
-*By Yug, modifications by 3247 - Unknown, CC BY-SA 2.5, https://commons.wikimedia.org/w/index.php?curid=1183592*
+* *By Yug, modifications by 3247 - Unknown, CC BY-SA 2.5, https://commons.wikimedia.org/w/index.php?curid=1183592*
 
 ## Inkscape
 
