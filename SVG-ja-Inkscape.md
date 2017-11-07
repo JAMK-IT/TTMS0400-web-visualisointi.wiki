@@ -14,9 +14,9 @@ Vektorigrafiikka toimii kun esitettävä asia on yksinkertaisia ja suht terävi�
 
 Koska SVG grafiikka perustuu XML-formaattiin, eli tekstiin, sen saa pakkaamalla erittäin pieneksi. Tälle tuskin on kuitenkaan tarvetta sillä SVG-kuvat ovat tyypillisesti rasterikuvia pienempiä.
 
-https://youtu.be/tq68cNkLoRw
+Eräs erittäin oleellinen seikka verrattuna rasterigrafiikkaan on se että koska SVG on tekstipohjaista, SVG:tä voidaan myös kirjoittaa "käsin" tai koodin avulla. Tämä voi olla hyödyllistä esimerkiksi käyttöliittymäelementtien piirrossa ja interaktiivisissa sovelluksissa. Tästä on alla hyvä video:
 
-Eräs erittäin oleellinen seikka verrattuna rasterigrafiikkaan on se että koska SVG on tekstipohjaista, SVG:tä voidaan myös kirjoittaa "käsin" tai koodin avulla. Tämä voi olla hyödyllistä esimerkiksi käyttöliittymäelementtien piirrossa ja interaktiivisissa sovelluksissa.
+https://www.youtube.com/watch?v=af4ZQJ14yu8
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Bitmap_VS_SVG.svg/512px-Bitmap_VS_SVG.svg.png)  
 *By Yug, modifications by 3247 - Unknown, CC BY-SA 2.5, https://commons.wikimedia.org/w/index.php?curid=1183592*
