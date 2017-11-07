@@ -8,6 +8,9 @@ SVG (Scalable Vector Graphics) grafiikka on nimensä mukaisesti skaalautuvaa vek
 
 Vektori- ja pikseligrafiikka eroaa toisistaan siten, että vektorigrafiikka on skaalattavissa postimerkistä kerrostalon seinälle - kun taas pikseligrafiikka ei. Jos otat 400x400 kokoisen jpg-kuvan netistä ja venytät sen koko näytön kokoiseksi, tulee kuvasta epäselvää muhjua ja ääriviivat katoavat.
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Bitmap_VS_SVG.svg/512px-Bitmap_VS_SVG.svg.png)
+By Yug, modifications by 3247 - Unknown, CC BY-SA 2.5, https://commons.wikimedia.org/w/index.php?curid=1183592
+
 Vektorigrafiikka toimii kun esitettävä asia on yksinkertaisia ja suht teräviä muotoja (esim. logot, nappulat, kuviot yms) kun taas pikseligrafiikkaa joudutaan käyttämään esimerkiksi valokuvissa.
 
 https://youtu.be/tq68cNkLoRw
