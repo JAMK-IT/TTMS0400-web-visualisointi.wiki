@@ -18,6 +18,9 @@ Etsi googlen kuvahausta seuraavien yritysten logot, lataa ne Inkscapeen referens
 
 Tallenna tulokset SVG:nä ja upi ne gittirepositorioosi.
 
-## Animation-harkka
+## Oman kuvan tuottaminen
 
-Tee oma
+**TÄMÄ VIELÄ KESKEN**
+
+Tee oppimillasi taidoilla jokin vektorikuva. Se voi olla esimerkiksi logo, painike, käyttöliittymäelementti, ikoni tai mitä vaan! Mieti mitä voisit tarvita omassa henkilökohtaisessa harjoitustyössäsi. 
+
