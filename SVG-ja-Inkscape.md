@@ -20,7 +20,7 @@ Eräs erittäin oleellinen seikka verrattuna rasterigrafiikkaan on se että kosk
 
 https://www.youtube.com/watch?v=af4ZQJ14yu8
 
-* *By Yug, modifications by 3247 - Unknown, CC BY-SA 2.5, https://commons.wikimedia.org/w/index.php?curid=1183592*
+**By Yug, modifications by 3247 - Unknown, CC BY-SA 2.5, https://commons.wikimedia.org/w/index.php?curid=1183592*
 
 ## Inkscape
 
