@@ -14,7 +14,7 @@ Koska SVG grafiikka perustuu XML-formaattiin, eli tekstiin, sen saa pakkaamalla 
 
 https://youtu.be/tq68cNkLoRw
 
-SVG:tä voidaan myös kirjoittaa "käsin" tai koodin avulla. Tämä voi olla hyödyllistä esimerkiksi käyttöliittymäelementtien piirrossa tai pelillisissä sovelluksissa.
+Eräs erittäin oleellinen seikka verrattuna rasterigrafiikkaan on se että koska SVG on tekstipohjaista, SVG:tä voidaan myös kirjoittaa "käsin" tai koodin avulla. Tämä voi olla hyödyllistä esimerkiksi käyttöliittymäelementtien piirrossa ja interaktiivisissa sovelluksissa.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Bitmap_VS_SVG.svg/512px-Bitmap_VS_SVG.svg.png)  
 *By Yug, modifications by 3247 - Unknown, CC BY-SA 2.5, https://commons.wikimedia.org/w/index.php?curid=1183592*
