@@ -32,6 +32,8 @@ Meidän yhteisessä Inkscape-harkassa käydään käyttöliittymä nopeasti läp
 Alla video jossa käydään läpi Inkscapen perus käyttöliittymäelementit ja pari työkalua:
 https://youtu.be/zUIOEXssTSE
 
+Inkscapen huono puoli on, että raa'an SVG-datan ulos saanti on hieman mutkikasta verrattuna Illustratoriin. Meidän on paras käyttää inline-svg:tä webissä, varsinkin jos halutaan tehdä muutoksia dynaamisesti. Täällä on ohjeita siihen: http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Web-Inkscape.html
+
 ## Linkkejä itseopiskeluun
 
 - https://www.w3schools.com/graphics/svg_intro.asp
