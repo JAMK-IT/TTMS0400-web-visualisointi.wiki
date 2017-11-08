@@ -20,6 +20,8 @@ Etsi googlen kuvahausta seuraavien yritysten logot, lataa ne Inkscapeen referens
 
 (logoille asetetaan guidelinet, eli suojavälit, mitä opettaja on tässä rikkonut törkeästi)
 
+---
+
 Tallenna tulokset SVG:nä ja upi ne gittirepositorioosi.
 
 ## Oman kuvan tuottaminen
