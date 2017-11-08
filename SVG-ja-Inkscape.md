@@ -30,3 +30,9 @@ Meidän yhteisessä Inkscape-harkassa käydään käyttöliittymä nopeasti läp
 
 Alla video jossa käydään läpi Inkscapen perus käyttöliittymäelementit ja pari työkalua:
 https://youtu.be/zUIOEXssTSE
+
+## Linkkejä itse-opiskeluun
+
+- https://www.w3schools.com/graphics/svg_intro.asp
+- https://developer.mozilla.org/en-US/docs/Web/SVG
+- https://en.wikipedia.org/wiki/Scalable_Vector_Graphics
