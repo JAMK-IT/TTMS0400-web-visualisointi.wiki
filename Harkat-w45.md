@@ -10,6 +10,7 @@ Käydään [tästä](https://www.gamasutra.com/blogs/ChrisHildenbrand/20111015/9
 
 Etsi googlen kuvahausta seuraavien yritysten logot, lataa ne Inkscapeen referenssiksi ja kopioi ne päälle piirtämällä käyttäen Bezier sekä Path Edit työkaluja. Typografiaa ei tarvitse yrittää kopioida. Voit etsiä myös haastavempiakin logoja kopioitavaksi Voit käyttää myös muitakin hyödyllisiä työkaluja (esim. rectangle, circle), mutta keskity eniten Bezier Toolin käyttöön. Muista myös grouppaus ja dublikaattien teko!
 
+---
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/LG_logo_%282015%29.svg/500px-LG_logo_%282015%29.svg.png)
 ![](https://upload.wikimedia.org/wikipedia/commons/e/ee/Logo_brand_Adidas.png)
