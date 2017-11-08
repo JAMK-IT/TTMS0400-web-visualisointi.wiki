@@ -24,9 +24,7 @@ Etsi googlen kuvahausta seuraavien yritysten logot, lataa ne Inkscapeen referens
 
 Tallenna tulokset SVG:nä ja upi ne gittirepositorioosi.
 
-## Oman kuvan tuottaminen
+## Oman kuvan tuottaminen, animointi
 
-**TÄMÄ VIELÄ KESKEN**.. Animointi?
-
-Tee oppimillasi taidoilla jokin vektorikuva. Se voi olla esimerkiksi logo, painike, käyttöliittymäelementti, ikoni tai mitä vaan! Mieti mitä voisit tarvita omassa henkilökohtaisessa harjoitustyössäsi. 
+Tee oppimillasi taidoilla jokin animoitu vektorikuva. Se voi olla esimerkiksi logo, painike, käyttöliittymäelementti, ikoni tai mitä vaan! Mieti mitä voisit tarvita omassa henkilökohtaisessa harjoitustyössäsi. Animaation ei tarvitse olla monimutkainen (esim. kevyt :hover efekti). Vinkkejä animointiin kannattaa katsoa tämän kerran videolinkistä sekä viime kerran css-animointimatskuista! 
 
