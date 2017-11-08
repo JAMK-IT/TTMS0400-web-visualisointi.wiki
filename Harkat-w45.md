@@ -26,7 +26,7 @@ Tallenna tulokset SVG:nä ja upi ne gittirepositorioosi.
 
 ## Oman kuvan tuottaminen
 
-**TÄMÄ VIELÄ KESKEN**
+**TÄMÄ VIELÄ KESKEN**.. Animointi?
 
 Tee oppimillasi taidoilla jokin vektorikuva. Se voi olla esimerkiksi logo, painike, käyttöliittymäelementti, ikoni tai mitä vaan! Mieti mitä voisit tarvita omassa henkilökohtaisessa harjoitustyössäsi. 
 
