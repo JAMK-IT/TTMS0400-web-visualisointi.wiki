@@ -1,7 +1,5 @@
 # SVG ja Inkscape
 
-[Avaa SVG/Inkscape-slaidisetti tästä!]()
-
 Tällä kerralla opettelemme mitä hyötyjä vektorigrafiikasta on, kuinka se toimii webbiselaimessa ja kuinka voimme tehdä yksinkertaista vektorigrafiikkaa Inkscapella.
 
 ## SVG
