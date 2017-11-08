@@ -36,3 +36,4 @@ https://youtu.be/zUIOEXssTSE
 - https://www.w3schools.com/graphics/svg_intro.asp
 - https://developer.mozilla.org/en-US/docs/Web/SVG
 - https://en.wikipedia.org/wiki/Scalable_Vector_Graphics
+- http://www.2dgameartguru.com/
