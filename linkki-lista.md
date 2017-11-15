@@ -34,4 +34,7 @@ Tässä dokumentissa toistaiseksi satunnaisessa järjestyksessä olevia hyödyll
 
 - http://slim-lang.com/
 - https://emmet.io/
- 
+- https://nodejs.org/
+- https://www.npmjs.com/
+- https://gruntjs.com/
+- https://gulpjs.com/
