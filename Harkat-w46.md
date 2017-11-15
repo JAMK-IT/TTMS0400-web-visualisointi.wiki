@@ -12,4 +12,4 @@ Tehdään tämä yhdessä opettajan mukana. Tarvittavia dokumentaatioita esimerk
 - https://gruntjs.com/getting-started
 - https://github.com/sindresorhus/grunt-sass
 
-Pyritään siihen 
+Tämä harjoitus voi jäädä kesken!
