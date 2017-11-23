@@ -34,7 +34,9 @@ Tarvitaan myös "loadNpmTasks" funktio:
 
 `grunt.loadNpmTasks('grunt-sass');`
 
+### Grunt-watch
 
+On mukava, että Gruntia ei tarvitse ajaa itse vaan se ajaa itsensä automaattisesti kun muutoksia tapahtuu projektissa. Asennetaan siis Grunt-watch!
 
 ## Muita ohjeita
 
