@@ -2,6 +2,8 @@
 
 Tässä dokkarissa on asennusohjeet kuinka asennetaan node+npm ympäristö, siihen Grunt taskrunner ja Gruntiin lisätään esimerkiksi SASS ja Grunt-Watch. Käyttöjärjestelmänä Ubuntu Linux.
 
+Kun asennukset on tehty, Grunt kuuntelee projektikansion tiedostoja ja ajaa automaattisesti sille asetetut taskit, eli meidän tapauksessa kääntää SCSS -> CSS. Gruntiin on myöhemmin helppo lisätä muitakin taskeja, esim. CSS:n minimointi, JSLint yms...
+
 ## Node.js ja NPM
 
 Aloitetaan Node.js asennus näillä ohjeilla: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
