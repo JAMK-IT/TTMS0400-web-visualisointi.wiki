@@ -26,6 +26,8 @@ Asennetaan seuraavaksi SASS komennolla `npm install grunt-sass`. Täältä löyt
 
 Mikäli otamme tuolta pohjan Gruntfileemme, meiltä puuttuu eräs oleellinen asia; nimittäin Gruntin "main looppi"!
 
+`module.exports = function(grunt) { kaikki tänne }`
+
 
 
 ## Muita ohjeita
