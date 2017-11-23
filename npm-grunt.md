@@ -22,7 +22,9 @@ Seuraavaksi lähdetään asentamaan Grunt. Tämä hoituu kätevästi npm:n avull
 
 Myöhemmin meidän tarvitsee luoda `Gruntfile.js` josta Grunt kuuntelee mitä taskeja sen kuuluu ajaa.
 
-Asennetaan seuraavaksi SASS komennolla `npm install grunt-sass`. Täältä löytyy hyvät ohjeet josta voimme ottaa pohjan Gruntfile.js:ksi! https://github.com/sindresorhus/grunt-sass
+Asennetaan seuraavaksi SASS komennolla `npm install grunt-sass`. Täältä löytyy hyvät ohjeet josta voimme ottaa pohjan Gruntfileksi! https://github.com/sindresorhus/grunt-sass
+
+Mikäli otamme tuolta pohjan Gruntfileemme, meiltä puuttuu eräs oleellinen asia; nimittäin Gruntin "main looppi"!
 
 
 
