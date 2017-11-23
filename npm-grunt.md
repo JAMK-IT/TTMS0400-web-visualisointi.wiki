@@ -16,8 +16,17 @@ Nyt kun meiltä löytyy Node.js sekä npm, meidän kannattaa alustaa meidän uus
 
 ## Grunt
 
+Gruntin käyttöön löytyy hyvät ohjeet täältä: 
+
 Seuraavaksi lähdetään asentamaan Grunt. Tämä hoituu kätevästi npm:n avulla. Katso ohjeet täältä: https://gruntjs.com/installing-grunt
 
+Myöhemmin meidän tarvitsee luoda `Gruntfile.js` josta Grunt kuuntelee mitä taskeja sen kuuluu ajaa.
+
+Asennetaan seuraavaksi SASS komennolla `npm install grunt-sass`. Voimme sen jälkeen käydä hakemassa 
+
+## Muita ohjeita
+
+- Gruntin käyttöön löytyy hyvät ohjeet täältä: https://gruntjs.com/getting-started
 
 
 
