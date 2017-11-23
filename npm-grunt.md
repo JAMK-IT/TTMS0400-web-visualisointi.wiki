@@ -28,7 +28,9 @@ Mikäli otamme tuolta pohjan Gruntfileemme, meiltä puuttuu eräs oleellinen asi
 
 `module.exports = function(grunt) { kaikki tänne }`
 
-Ta
+Tarvitaan myös "loadNpmTasks" funktio:
+
+`grunt.loadNpmTasks('grunt-sass');`
 
 
 
@@ -36,8 +38,5 @@ Ta
 
 - Gruntin käyttöön löytyy hyvät ohjeet täältä: https://gruntjs.com/getting-started
 
-Tarvitaan myös "loadNpmTasks" funktio:
-
-`grunt.loadNpmTasks('grunt-sass');`
 
 
