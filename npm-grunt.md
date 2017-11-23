@@ -10,11 +10,16 @@ Sen jälkeen tarkistetaan node.js ja npm versiot komennoilla:
 
 `nodejs -v` ja `npm -v`
 
-## Grunt
-
-Kun meiltä löytyy Node.js+npm ympäristö, voimme aloittaa Gruntin asennus. Tätä ennen meidän on kuitenkin hyvä "initialisoida" meidän uusi npm projektimme. Se tapahtuu komennolla:
+Nyt kun meiltä löytyy Node.js sekä npm, meidän kannattaa alustaa meidän uusi npm-projektimme. Alustuksessa npm:lle syötetään tietoja projektistamme ja tämän jälkeen npm luo meille package.json tiedoston jota tarvitsemme myöhemmin. Tämä tapahtuu komennolla:
 
 `npm init`
+
+## Grunt
+
+Seuraavaksi lähdetään asentamaan Grunt. Tämä hoituu kätevästi npm:n avulla. Katso ohjeet täältä: https://gruntjs.com/installing-grunt
+
+
+
 
 
 
