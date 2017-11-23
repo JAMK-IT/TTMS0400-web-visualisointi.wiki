@@ -40,6 +40,16 @@ Tarvitaan myös "loadNpmTasks" funktio:
 
 On mukava, että Gruntia ei tarvitse ajaa itse vaan se ajaa itsensä automaattisesti kun muutoksia tapahtuu projektissa. Asennetaan siis Grunt-watch!
 
+Ohjeet grunt-watchin sekä sen asetuksiin löydät täältä: https://github.com/gruntjs/grunt-contrib-watch
+
+Asetukset on määriteltävä `Gruntfile.js` tiedostossa!
+
+### Toimiva Gruntfile.js
+
+Tässä vaiheessa meidän toimiva Gruntfilemme kuuluisi näyttää tältä:
+
+
+
 ## Muita ohjeita
 
 - Gruntin käyttöön löytyy hyvät ohjeet täältä: https://gruntjs.com/getting-started
