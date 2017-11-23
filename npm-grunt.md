@@ -8,11 +8,13 @@ Aloitetaan Node.js asennus näillä ohjeilla: https://nodejs.org/en/download/pac
 
 Sen jälkeen tarkistetaan node.js ja npm versiot komennoilla:
 
-`nodejs -v` ja `npm -v`.
+`nodejs -v` ja `npm -v`
 
 ## Grunt
 
 Kun meiltä löytyy Node.js+npm ympäristö, voimme aloittaa Gruntin asennus. Tätä ennen meidän on kuitenkin hyvä "initialisoida" meidän uusi npm projektimme. Se tapahtuu komennolla:
 
-`npm init`. 
+`npm init`
+
+
 
