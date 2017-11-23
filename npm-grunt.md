@@ -28,13 +28,16 @@ Mikäli otamme tuolta pohjan Gruntfileemme, meiltä puuttuu eräs oleellinen asi
 
 `module.exports = function(grunt) { kaikki tänne }`
 
+Ta
+
 
 
 ## Muita ohjeita
 
 - Gruntin käyttöön löytyy hyvät ohjeet täältä: https://gruntjs.com/getting-started
 
+Tarvitaan myös "loadNpmTasks" funktio:
 
-
+`grunt.loadNpmTasks('grunt-sass');`
 
 
