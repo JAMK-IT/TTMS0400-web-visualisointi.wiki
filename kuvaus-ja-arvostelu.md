@@ -22,8 +22,8 @@ Kurssilla minimivaatimus on ottaa käyttöön jokin CSS-kirjasto ja toteuttaa re
    - Onko kirjaston elementit ollut kehityksessä alusta asti, vai onko kirjasto lyöty sivuston päälle ja otettu nopeasti pari elementtiä käyttöön
 - Responsiivista toteutusta
    - Opettaja katsoo kuinka sivusto venyy ja paukkuu eri selaimilla, myös IE:llä emuloiden vanhempia IE versioita!
-- Grafiikka ja sivuston koko
-   - Sivuston perforcmance (latausaika, koko). Inspectorin network välilehti ja esim https://developers.google.com/speed/pagespeed/
+- Sivuston performancea
+   - Tähän vaikuttaa esim. grafiikan optimointi. Voidaan tutkia esim: https://developers.google.com/speed/pagespeed/ tai  inspectorin network välilehden kautta 
 
 | Arvosana | Tavoitteet | Esimerkkitekniikoita |
 |:---------|------------|-----------|
