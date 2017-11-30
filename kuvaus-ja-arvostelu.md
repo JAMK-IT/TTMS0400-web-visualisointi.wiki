@@ -8,7 +8,7 @@ Kurssin alkupään kontaktitunneilla käydään läpi käytettävää teknologia
 
 ## Arvostelu
 
-Kurssilla palautetaan harjoitustyö sekä loppuraportti. Harjoitustyö on jonkinlainen verkkosivusto/palvelu, joka tuotetaan Githubin gh-pagesin päälle, jolloin voidaan palauttaa vain osoite projektiinsa. Dokumentaatio tulee olla GH/GL wikissä. Raportissa tulee pohtia seuraavia asioita:
+Kurssilla palautetaan harjoitustyö sekä loppuraportti. Harjoitustyö on jonkinlainen verkkosivusto/palvelu, joka tuotetaan Githubin gh-pagesin päälle. Dokumentaatio tulee olla Github wikissä. Raportissa tulee pohtia seuraavia asioita:
 
 - Resursointi (ajankäyttö)
 - Teknologiavalinnat
@@ -24,5 +24,13 @@ Kurssilla minimivaatimus on ottaa käyttöön jokin CSS-kirjasto ja toteuttaa re
 | 3 | Näyttävä toteutus joka skaalautuu hyvin eri alustoille. | Portfoliosivu, Bootstrap/Foundation, Flexbox, GIT, etc. |
 | 2 | Yksinkertainen toteutus jossa on visuaalisuutta jo mietitty. Skaalautuu välttävästi. Tukee yleisimpiä selaimia hyvin. | Yksinkertainen portfoliosivu, css-kirjaston elementtejä muokattu omanlaiseksi, GIT |
 | 1 | Yksinkertainen toteutus, jossa käytetty valmiita elementtä copy-pastella. Skaalautuu välttävästi. Huono selaintuki. | CSS-kirjaston vakioelementit muokkaamatta, GIT |
+
+**Arvioinnissa katsotaan erityisesti:**
+- Kirjaston/kirjastojen järkevää käyttöä
+   - Onko kirjaston elementit ollut kehityksessä alusta asti, vai onko kirjasto lyöty sivuston päälle ja otettu nopeasti pari elementtiä käyttöön
+- Responsiivista toteutusta
+   - Opettaja katsoo kuinka sivusto venyy ja paukkuu eri selaimilla, myös IE:llä emuloiden vanhempia IE versioita!
+- Grafiikka ja sivuston koko
+   - Sivuston perforcmance (latausaika, koko). Inspectorin network välilehti ja esim https://developers.google.com/speed/pagespeed/
 
 Taulukon arvostelu suuntaa-antava. Opettajalta saa kysyessä arvion mihin suuntaan työ on kehittymässä.
