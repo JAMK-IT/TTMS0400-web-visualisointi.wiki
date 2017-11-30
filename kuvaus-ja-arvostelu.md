@@ -15,7 +15,7 @@ Kurssilla palautetaan harjoitustyö sekä loppuraportti. Harjoitustyö on jonkin
 - Yleisiä mietteitä työn kulusta ja mitä tuli opittua
 - Arvosana-ehdotus itselle
 
-Kurssilla minimivaatimus on ottaa käyttöön jokin CSS-kirjasto ja toteuttaa responsiivinen verkkosivu. Vitosen työssä tarvii verkkosivuston olla jo kattava, toteutuksen oltava visuaalisesti näyttävä ja sisältää edistyneitä teknologioita.
+Kurssilla minimivaatimus on ottaa käyttöön jokin CSS-kirjasto ja toteuttaa responsiivinen verkkosivu käyttäen GIT versiohallintaa. Sivuston tulee löytyä Github-repositoriosta jolla on gh-pages branch, jotta se on nähtävissä suoraan verkosta. Vitosen työssä tarvii verkkosivuston olla jo kattava, toteutuksen oltava visuaalisesti näyttävä ja sisältää edistyneitä teknologioita.
 
 **Arvioinnissa katsotaan erityisesti:**
 - Kirjaston/kirjastojen järkevää käyttöä
