@@ -12,7 +12,7 @@ Gh-pages on Githubin ominaisuus toimia yksinkertaisena webbipalvelimena jolla vo
 
 Ensiksi luodaan itselle oma github.io-osoite, eli luodaan repositorio nimellä *tunnus*.github.io ja enabloidaan github pages ominaisuus asetuksista. Katso tarkemmat ohjeet tähän vaiheeseen täältä: https://guides.github.com/features/pages/
 
-Sen jälkeen kun sinulla on omatunnus.github.io landing page olemassa, pystyt joka ikiselle repollesi tekemään oman verkkosivun luomalla niihin branchin `gh-pages`. Tämä branch luodaan gitissä komennolla `git branch gh-pages`.  Näihin sivuihin pääsee sitten käsiksi osoitteesta: omatunnus.github.io/repon_nimi.
+Sen jälkeen kun sinulla on omatunnus.github.io landing page olemassa, pystyt joka ikiselle repollesi tekemään oman verkkosivun luomalla niihin branchin `gh-pages`. Tämä branch luodaan gitissä komennolla `git branch gh-pages`. Vielä tarvitsee siirtyä kyseiseen branchiin komennolla `git checkout gh-pages`. Nyt jos kirjoitat `git status`, pitäisi gitin kertoa että työskentelet gh-pages branchissa! Näihin sivuihin pääsee sitten käsiksi osoitteesta: omatunnus.github.io/repon_nimi.
 
 **HUOM:** Muista jatkossa työskennellä AINA gh-pages branchissa! Tarkista kirjottamalla `git status`
 **HUOM:** Jatkossa puske gittiin komennolla `git push origin gh-pages`!
