@@ -9,15 +9,15 @@ Jos tulee aivan ylitsepääsemättömiä ongelmia gh-pagesin kanssa, voidaan kä
 - W37: [Kertaus-tutoriaali](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/harkat-w37#tutoriaali)
 - W39: [Responsiivinen toteutus](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/harkat-w39#responsiivinen-toteutus)
 - W40
-   - W40-1: [Bootstrap vakiotyylit](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/harkat-w41#harjoitus-bootstrap-vakiotyylit)
-   - W40-2: [Bootstrap teeman käyttöönotto](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/harkat-w41#harjoitus-bootstrap-teeman-k%C3%A4ytt%C3%B6%C3%B6notto)
+   - W40-1: [CSS-kirjastojen tutkiminen](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/harkat-w40#css-kirjastofw-harkka)
+   - W40-2: [Mockup-harkka](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/harkat-w40#mockup-prototyyppi)
 - W41
-   - W41-1
-   - W41-2
+   - W41-1: [Bootstrap vakiotyylit](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/harkat-w41#harjoitus-bootstrap-vakiotyylit)
+   - W41-2: [Bootstrap teeman käyttöönotto](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/harkat-w41#harjoitus-bootstrap-teeman-k%C3%A4ytt%C3%B6%C3%B6notto)
 - W44
-   - W44-1
-   - W44-2
-- W45
+   - W44-1: [CSS-transition harkka](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/harkat-w44#transition-harkka)
+   - W44-2: [CSS-animation harkka](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/harkat-w44#animation-harkka)
+- W45: [Bezier-tool harkka](https://github.com/JAMK-IT/TTMS0400-web-visualisointi/wiki/Harkat-w45#bezier-toolin-harjoittelu)
 - Henkilökohtainen lopputyö
 - Lopputyön raportti
 
