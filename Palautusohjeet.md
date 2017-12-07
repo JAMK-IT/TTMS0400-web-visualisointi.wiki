@@ -6,9 +6,16 @@ Kurssilla palautetaan yhteiset harjoitustyöt, henkilökohtainen harjoitustyö j
 
 ## Gh-pages?
 
+Että opettaja pystyy tarkistamaan kurssityöt, pitää ne saada verkkoon näkyviin! Tässä meitä auttaa gh-pahes. (jos tulee ihan totaalisia ongelmia niin studentin S-kansio käy myös, kunhan linkit löytyy opettajalta)
+
 Gh-pages on Githubin ominaisuus toimia yksinkertaisena webbipalvelimena jolla voi tehdä yksinkertaisia verkkosivuja omille repositorioilleen. Gh-pages ominaisuudet pitää aktivoita.
 
-Ensiksi luodaan itselle oma github.io-osoite, eli luodaan repositorio nimellä *tunnus*.github.io ja enabloidaan github pages ominaisuus asetuksista.
+Ensiksi luodaan itselle oma github.io-osoite, eli luodaan repositorio nimellä *tunnus*.github.io ja enabloidaan github pages ominaisuus asetuksista. Katso tarkemmat ohjeet tähän vaiheeseen täältä: https://guides.github.com/features/pages/
+
+Sen jälkeen kun sinulla on omatunnus.github.io landing page olemassa, pystyt joka ikiselle repollesi tekemään oman verkkosivun luomalla niihin branchin `gh-pages`. Tämä branch luodaan gitissä komennolla `git branch gh-pages`.  Näihin sivuihin pääsee sitten käsiksi osoitteesta: omatunnus.github.io/repon_nimi.
+
+**HUOM:** Muista jatkossa työskennellä AINA gh-pages branchissa! Tarkista kirjottamalla `git status`
+**HUOM:** Jatkossa puske gittiin komennolla `git push origin gh-pages`!
 
 
 ##
