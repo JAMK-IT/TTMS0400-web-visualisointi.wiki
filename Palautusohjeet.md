@@ -2,6 +2,8 @@
 
 Kurssilla palautetaan yhteiset harjoitustyöt, henkilökohtainen harjoitustyö ja sen raportti. Kaikkien tulee olla Github-repositoriossa tai repositorioissa ja repoissa kuuluu olla `gh-pages` branch että opettaja voi ne tarkistaa!
 
+Jos tulee aivan ylitsepääsemättömiä ongelmia gh-pagesin kanssa, voidaan käyttää myös studentin S-palvelinta. Tällöin opettaja ei voi tarkistaa onko GIT hallussa, joten vaikuttaa kurssiarvosanaan.
+
 ## Mitä kaikkea kuuluu palauttaa?
 
 ## Gh-pages?
@@ -16,6 +18,3 @@ Sen jälkeen kun sinulla on omatunnus.github.io landing page olemassa, pystyt jo
 
 **HUOM:** Muista jatkossa työskennellä AINA gh-pages branchissa! Tarkista kirjottamalla `git status`
 **HUOM:** Jatkossa puske gittiin komennolla `git push origin gh-pages`!
-
-
-##
