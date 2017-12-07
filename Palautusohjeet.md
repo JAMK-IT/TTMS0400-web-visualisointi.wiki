@@ -6,6 +6,21 @@ Jos tulee aivan ylitsepääsemättömiä ongelmia gh-pagesin kanssa, voidaan kä
 
 ## Mitä kaikkea kuuluu palauttaa?
 
+- W37
+- W39
+- W40
+   - W40-1
+   - W40
+- W41
+   - W41-1
+   - W41-2
+- W44
+   - W44-1
+   - W44-2
+- W45
+- Henkilökohtainen lopputyö
+- Lopputyön raportti
+
 ## Gh-pages?
 
 Että opettaja pystyy tarkistamaan kurssityöt, pitää ne saada verkkoon näkyviin! Tässä meitä auttaa gh-pahes. (jos tulee ihan totaalisia ongelmia niin studentin S-kansio käy myös, kunhan linkit löytyy opettajalta)
